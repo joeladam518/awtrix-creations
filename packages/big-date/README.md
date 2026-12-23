@@ -79,3 +79,17 @@ to the script. Open an issue with that message and your settings.
 - `draw()` only paints. The layout is worked out when the date changes and once a minute; the color is
   picked in `loop()` about once a second.
 - Doesn't change any device setting.
+
+---
+
+## Changelog
+
+### 1.1
+
+- **Follows the global text color:** with **Custom color** off, the date now uses only the device's
+  global text color. Change that and the date changes with it.
+- **"Day color" is now "Color".** Your saved color carries over.
+
+### 1.0
+
+- First release.

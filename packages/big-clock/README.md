@@ -75,3 +75,20 @@ to the script. Open an issue with that message and your settings.
   every option combination. Nothing draws outside the 52×16 panel.
 - `draw()` only paints. The color is picked in `loop()` about once a second.
 - Doesn't change any device setting.
+
+---
+
+## Changelog
+
+### 1.1
+
+- **Thinner digits:** every stroke is now 2 pixels instead of 3, so the clock looks lighter.
+- **Clearer 2 and 5:** the 2 has a diagonal and a flat base, and the 5 has a square top-left corner, so
+  neither reads as an S any more.
+- **Follows the global text color:** with **Custom color** off, the clock now uses only the device's
+  global text color. Change that and the clock changes with it.
+- **"Day color" is now "Color".** Your saved color carries over.
+
+### 1.0
+
+- First release.
